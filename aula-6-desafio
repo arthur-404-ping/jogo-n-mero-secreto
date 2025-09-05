@@ -1,0 +1,7 @@
+tupla = (18,"arthu",12345678900,True)
+print("seu nome é",tupla[1])
+lista = list(tupla)
+while list[1] < 18:
+ lista[1] = int(input("digite uma idade maior ou igual a 18: "))
+ tupla = tuple(lista)
+ print("nova idade",tupla[1])

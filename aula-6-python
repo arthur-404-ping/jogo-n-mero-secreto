@@ -1,0 +1,20 @@
+#criando tuplas
+numero = (1.5, "um",2, "dois",3,"três",True, False)
+print(type (numero[0]))
+
+num1 = 2 
+num2 = 0.5
+
+print(num1/num2) 
+
+number = input("qual o seu numero:")
+print(type(number))
+
+#usando metodo len
+
+print(len(numero))
+
+#metodo index
+print(numero.index("arthur"))
+
+'''criar uma tupla com nome idade cpf e booleano e imprimir ela criar while(se a idade for menor que 18 ele ira ter q mandar q vc tem q colocar novamente ate dar certo)'''
